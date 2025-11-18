@@ -1,0 +1,48 @@
+/* Minimal styles */
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --accent:#0066ff;
+  --accent-600:#0051d1;
+  --muted:#525f7f;
+  --border:#e6edf8;
+  --result-bg:#f5f7fb;
+}
+
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{background:var(--bg);color:var(--muted);display:flex;align-items:center;justify-content:center;padding:2rem}
+
+#app{background:var(--card);border-radius:12px;padding:2.25rem;box-shadow:0 12px 40px rgba(12,32,64,0.08);max-width:640px;width:100%;text-align:center}
+h1{color:var(--accent);margin-top:0;font-size:1.4rem}
+
+button{background:var(--accent);color:white;border:0;padding:0.6rem 1rem;border-radius:8px;cursor:pointer;font-weight:600}
+button:active{transform:translateY(1px)}
+button:focus{outline:3px solid rgba(0,102,255,0.12)}
+
+/* Calculator styles */
+.calculator{margin-top:1rem;text-align:left;max-width:520px;margin-left:auto;margin-right:auto;padding:1rem;border-radius:10px;border:1px solid var(--border);background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4))}
+.calculator{box-shadow:0 6px 18px rgba(8,24,48,0.04)}
+
+.calc-row{display:grid;grid-template-columns:110px 1fr;gap:0.75rem 1rem;align-items:center;margin-bottom:0.75rem}
+.calc-row label{display:inline-block;font-weight:700;color:var(--muted);font-size:0.95rem}
+
+input[type="number"], select{
+  width:100%;padding:0.6rem;border-radius:8px;border:1px solid var(--border);background:white;box-shadow:inset 0 1px 0 rgba(12,32,64,0.02);transition:box-shadow 120ms ease,border-color 120ms ease; font-size:0.95rem
+}
+input[type="number"]:focus, select:focus{border-color:var(--accent);box-shadow:0 4px 18px rgba(0,102,255,0.08)}
+
+.controls{display:flex;gap:0.75rem;align-items:center}
+#calc{background:var(--accent);color:#fff;padding:0.6rem 1.1rem;border-radius:8px;border:0}
+#calc:hover{background:var(--accent-600)}
+#reset{background:transparent;color:var(--accent);border:1px solid var(--border);padding:0.55rem 0.9rem;border-radius:8px}
+#reset:hover{background:rgba(0,102,255,0.04)}
+
+.result{padding:0.9rem 1rem;background:var(--result-bg);border-radius:8px;font-weight:700;color:#0b1b3a;font-size:1.05rem;text-align:left}
+.result small{display:block;font-weight:500;color:#64748b;font-size:0.78rem;margin-top:4px}
+
+@media (max-width:480px){
+  .calc-row{grid-template-columns:1fr}
+  .calc-row label{margin-bottom:6px}
+  #app{padding:1rem}
+  .calculator{padding:0.75rem}
+}

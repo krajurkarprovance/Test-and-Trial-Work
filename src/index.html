@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First Copilot Project</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <main id="app">
+      <h1>Hello — Kalpana Copilot project</h1>
+      <p id="msg">Loading...</p>
+
+      <section class="calculator" aria-label="Simple calculator">
+        <div class="calc-row">
+          <label for="a">Value A</label>
+          <input id="a" type="number" step="any" placeholder="Enter number" />
+        </div>
+
+        <div class="calc-row">
+          <label for="b">Value B</label>
+          <input id="b" type="number" step="any" placeholder="Enter number" />
+        </div>
+
+        <div class="calc-row">
+          <label for="op">Operation</label>
+          <select id="op" aria-label="Operation">
+            <option value="add">+</option>
+            <option value="subtract">-</option>
+            <option value="multiply">*</option>
+            <option value="divide">/</option>
+          </select>
+        </div>
+
+        <div class="calc-row">
+          <button id="calc">Calculate</button>
+          <button id="reset" type="button">Reset</button>
+        </div>
+
+        <div class="calc-row">
+          <div id="result" class="result" aria-live="polite">Result: —</div>
+        </div>
+      </section>
+
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

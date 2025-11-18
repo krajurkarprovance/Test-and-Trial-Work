@@ -1,0 +1,17 @@
+{
+  "name": "first-copilot-project",
+  "version": "1.0.0",
+  "description": "A minimal, industry-standard HTML + JavaScript project scaffold with npm support.",
+  "main": "src/js/main.js",
+  "scripts": {
+    "start": "live-server ./src --port=5173 --open=index.html",
+    "build": "echo \"No build step configured. Add a bundler (Vite/Parcel/webpack) if needed.\"",
+    "test": "echo \"No tests configured.\""
+  },
+  "keywords": ["html","javascript","scaffold","npm"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
